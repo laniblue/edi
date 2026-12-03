@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPT 프롬프트 10개 · 이디</title>
+<meta name="description" content="마누스 같은 AI PPT 도구에 붙여 넣는 요청 문장 10개">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+@font-face{font-family:Paperlogy;src:url(img/Paperlogy-7Bold.ttf);font-weight:700}
+@font-face{font-family:Paperlogy;src:url(img/Paperlogy-6SemiBold.ttf);font-weight:600}
+:root{--o:#ff7a1a;--ol:#fff0e0;--ink:#191f28;--sub:#4e5968;--mute:#8b95a1;--line:#ece6da;--bg:#fff7e8;--b:#3563c9;--bl:#e9efff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(#f3e6cc 1.4px,transparent 1.6px) 0 0/18px 18px;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 60px}
+h1,h2,h3{font-family:Paperlogy,"Pretendard Variable",sans-serif}
+.brand{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:700;color:var(--o)}
+.brand a{color:var(--sub);text-decoration:none;font-weight:600}
+.hero{margin-top:18px;background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:26px 22px 160px;position:relative;overflow:hidden}
+.tag{display:inline-block;background:var(--o);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.hero h1{font-size:31px;line-height:1.3;margin:14px 0 10px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--o);box-shadow:inset 0 -10px 0 #ffe2c4}
+.hero p{font-size:16px;line-height:1.55;color:var(--sub);margin:0;font-weight:600;max-width:62%}
+.hero .ch{position:absolute;right:30px;bottom:-42px;width:168px}
+h2{font-size:20px;margin:34px 0 12px;letter-spacing:-.3px}
+.ms{font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;-webkit-font-feature-settings:"liga";font-feature-settings:"liga";font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24}
+.ms.f{font-variation-settings:"FILL" 1,"wght" 400,"GRAD" 0,"opsz" 24}
+.rule{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rule div{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px 4px;text-align:center}
+.rule i{font-style:normal;display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin:0 auto;border-radius:50%;background:var(--ol);color:var(--o);font-weight:800;font-size:14px}
+.rule b{display:block;font-size:13px;margin-top:7px;line-height:1.35}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:22px 18px;margin-top:16px}
+.card .lab{display:inline-block;background:var(--b);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px;letter-spacing:.04em}
+.card h3{font-size:23px;line-height:1.3;margin:12px 0 6px;letter-spacing:-.3px}
+.card .when{font-size:15px;color:var(--mute);line-height:1.55;margin:0 0 16px;font-weight:600}
+.site{display:flex;align-items:center;gap:12px;background:var(--bl);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}
+.site .ms{font-size:34px;color:var(--b)}
+.site b{font-size:17px;display:block}.site small{color:var(--sub);font-size:13px;font-weight:600}
+.site em{font-style:normal;margin-left:auto;color:var(--b);font-weight:800;font-size:15px}
+.cmp{display:flex;gap:8px;margin-top:14px}
+.cmp div{flex:1;border-radius:14px;padding:12px;text-align:center}
+.cmp small{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;margin-bottom:8px}
+.cmp .ms{font-size:30px;margin:0 3px}
+.cmp .bad{background:#f2f4f6;color:var(--sub)}.cmp .bad small{color:#e5534b}
+.cmp .good{background:var(--bl);color:var(--b)}.cmp .good small{color:#2f9e5a}
+.tip{margin-top:12px;font-size:14px;line-height:1.65;color:var(--sub);font-weight:600}
+.tip b{color:var(--ink)}.tip a{color:var(--b);font-weight:800}
+.grp{margin-top:14px}
+.grp h4{margin:0 0 8px;font-size:15px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-family:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
+.chips button .ms{font-size:22px;color:var(--b)}
+.chips button.done{border-color:var(--o);background:var(--ol)}
+.chk{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:6px 16px;margin-top:4px}
+.chk div{display:flex;gap:10px;align-items:flex-start;padding:13px 0;font-size:15px;font-weight:600;line-height:1.55;border-bottom:1px solid #f2f4f6}
+.chk div:last-child{border-bottom:0}
+.chk svg{flex:none;width:20px;height:20px;stroke:var(--o);margin-top:2px}
+.chk code{font-family:inherit;background:var(--ol);color:var(--o);padding:1px 6px;border-radius:6px;font-weight:700;white-space:nowrap}
+.pal{display:flex;gap:10px;align-items:center;margin-top:14px}
+.pal span{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#fff;border:1.5px solid var(--line)}
+.pal .ms{font-size:30px}
+.pal p{margin:0;font-size:13px;color:var(--mute);font-weight:600;line-height:1.5}
+.end{margin-top:34px;background:var(--o);color:#fff;border-radius:24px;padding:24px 20px 78px;position:relative;overflow:hidden}
+.end h3{font-size:22px;line-height:1.35;margin:0 0 8px}
+.end p{font-size:15px;line-height:1.6;margin:0 0 16px;font-weight:600}
+.end a{display:inline-block;background:#fff;color:var(--o);font-weight:700;font-size:15px;padding:12px 18px;border-radius:12px;text-decoration:none}
+.end .ch{position:absolute;right:30px;bottom:-42px;width:168px}
+.note{font-size:12px;color:var(--mute);line-height:1.6;margin-top:18px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;font-size:14px;font-weight:600;padding:12px 18px;border-radius:12px;transition:.25s;opacity:0;white-space:nowrap}
+.toast.on{transform:translateX(-50%);opacity:1}
+@media (max-width:380px){.hero h1{font-size:27px}.hero .ch{width:148px;bottom:-37px;right:22px}.end .ch{width:148px;bottom:-37px;right:22px}.rule b{font-size:12px}}
+.pr{white-space:pre-wrap;word-break:keep-all;background:#f7f4ee;border-radius:14px;padding:14px;font-size:14.5px;line-height:1.7;font-weight:600;margin:0;font-family:inherit;color:var(--ink)}
+.copy{width:100%;margin-top:10px;border:0;background:var(--o);color:#fff;border-radius:12px;padding:13px;font:700 15px "Pretendard Variable",sans-serif;cursor:pointer}
+.shot{width:100%;border-radius:12px;border:1.5px solid var(--line);display:block}
+.cap{font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 6px}
+.site+.site{margin-top:8px}
+</style></head><body><div class="wrap">
+<div class="brand">이디 · PPT 꿀팁<a href="https://www.instagram.com/ppt.edi/">@ppt.edi</a></div>
+<section class="hero"><span class="tag">무료 자료</span><h1>PPT 만들기,<br><em>한 마디면 끝나요</em></h1><p>마누스 같은 AI PPT 도구에<br>복사해서 쓰는 프롬프트 10개</p><img class="ch" src="img/edi_char2.png" alt="이디 캐릭터"></section>
+<section class="card"><span class="lab">시작 전</span><h3>재료 3가지</h3><p class="when">요청하기 전에 이것부터 챙겨요.</p><div class="chk"><div>1. 참고자료: 내 파일(PDF, 워드, 엑셀)이나 참고할 주소</div><div>2. 디자인: 평소 쓰는 템플릿이나 마음에 드는 슬라이드 그림</div><div>3. 발표 정보: 대상, 분량, 목차, 톤</div></div></section><section class="card"><span class="lab">PROMPT 01</span><h3>과제 발표</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p0">[주제]로 과제 발표 자료를 만들어 줘. 대상은 [교수님과 학생], 분량은 [8장], 한 장에 한 가지 이야기만 담아 줘.</pre><button class="copy" data-t="p0">복사하기</button></section><section class="card"><span class="lab">PROMPT 02</span><h3>회사 보고</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p1">[기간] 업무 보고 자료를 만들어 줘. 첫 장은 결론, 그다음은 진행 상황, 문제, 다음 할 일 순서로 해 줘.</pre><button class="copy" data-t="p1">복사하기</button></section><section class="card"><span class="lab">PROMPT 03</span><h3>기획 제안</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p2">[아이디어] 제안 자료를 만들어 줘. 문제, 해결 방법, 일정, 필요한 것 순서로 해 줘. 내가 주지 않은 숫자는 만들지 마.</pre><button class="copy" data-t="p2">복사하기</button></section><section class="card"><span class="lab">PROMPT 04</span><h3>처음 요청 틀</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p3">[주제] 발표 자료를 만들어 줘. 대상: [ ] 목적: [ ] 분량: [ ] 목차: [ ] 톤: [ ] 불릿은 3개 이내로 해 줘.</pre><button class="copy" data-t="p3">복사하기</button></section><section class="card"><span class="lab">PROMPT 05</span><h3>자료 근거</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p4">첨부한 [파일 이름]을 근거로 만들어 줘. 쓴 수치에는 출처를 적어 줘.</pre><button class="copy" data-t="p4">복사하기</button></section><section class="card"><span class="lab">PROMPT 06</span><h3>핵심 정리</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p5">[번호]번 슬라이드는 핵심만 남겨서 정리해 줘.</pre><button class="copy" data-t="p5">복사하기</button></section><section class="card"><span class="lab">PROMPT 07</span><h3>분량 줄이기</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p6">[번호]번 슬라이드 내용이 넘치니까 3줄로 줄여 줘.</pre><button class="copy" data-t="p6">복사하기</button></section><section class="card"><span class="lab">PROMPT 08</span><h3>제목 고치기</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p7">[번호]번 슬라이드 제목을 더 눈에 띄게 바꿔 줘.</pre><button class="copy" data-t="p7">복사하기</button></section><section class="card"><span class="lab">PROMPT 09</span><h3>차트 정리</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p8">[번호]번 슬라이드 차트 글자가 겹치지 않게 정리해 줘.</pre><button class="copy" data-t="p8">복사하기</button></section><section class="card"><span class="lab">PROMPT 10</span><h3>색 바꾸기</h3><p class="when">[ ] 안만 바꿔서 붙여 넣어요.</p><pre class="pr" id="p9">[번호]번 슬라이드 색을 파란색 계열로 바꿔 줘.</pre><button class="copy" data-t="p9">복사하기</button></section><section class="card"><span class="lab">고칠 때</span><h3>3가지를 콕 집기</h3><p class="when">"더 좋게 해줘"만 보내면 어디를 고칠지 알기 어려워요.</p><div class="chk"><div>1. 번호: 몇 번 슬라이드인지</div><div>2. 부분: 제목, 불릿, 차트 중 무엇인지</div><div>3. 분량: 몇 개, 몇 줄인지</div></div><p class="tip">고칠 게 여러 개면 번호를 붙여 한 번에 보내요.</p></section><section class="card"><span class="lab">마무리</span><h3>파일로 내보내기</h3><p class="when"></p><div class="chk"><div>PPTX: 파워포인트에서 열어 직접 고칠 때</div><div>PDF: 그대로 공유하거나 인쇄할 때</div></div></section><section class="end"><h3>PPT 만들 때<br>다시 꺼내 보세요</h3><p>다음 PPT 꿀팁도 받으려면<br>팔로우!</p><a href="https://www.instagram.com/ppt.edi/">@ppt.edi</a><img class="ch" src="img/edi_char2.png" alt=""></section>
+<p class="note">요청 문장은 이디가 새로 정리한 예시예요. 결과는 쓸 때마다 달라질 수 있으니 숫자와 내용은 직접 확인하세요.</p>
+</div><div class="toast" id="toast">복사 완료! 붙여 넣으세요</div>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+ const t=document.getElementById(b.dataset.t).textContent;
+ try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+ const s=document.getElementById('toast');s.classList.add('on');setTimeout(()=>s.classList.remove('on'),1500);
+}));
+</script></body></html>
