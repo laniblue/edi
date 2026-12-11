@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드 PPT 도구 5개 설치 가이드 · 이디</title>
+<meta name="description" content="클로드로 발표 자료를 만들 때 깔아 두면 좋은 도구 5개 설치 방법">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+@font-face{font-family:Paperlogy;src:url(img/Paperlogy-7Bold.ttf);font-weight:700}
+@font-face{font-family:Paperlogy;src:url(img/Paperlogy-6SemiBold.ttf);font-weight:600}
+:root{--o:#ff7a1a;--ol:#fff0e0;--ink:#191f28;--sub:#4e5968;--mute:#8b95a1;--line:#ece6da;--bg:#fff7e8;--b:#3563c9;--bl:#e9efff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(#f3e6cc 1.4px,transparent 1.6px) 0 0/18px 18px;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 60px}
+h1,h2,h3{font-family:Paperlogy,"Pretendard Variable",sans-serif}
+.brand{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:700;color:var(--o)}
+.brand a{color:var(--sub);text-decoration:none;font-weight:600}
+.hero{margin-top:18px;background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:26px 22px 160px;position:relative;overflow:hidden}
+.tag{display:inline-block;background:var(--o);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.hero h1{font-size:31px;line-height:1.3;margin:14px 0 10px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--o);box-shadow:inset 0 -10px 0 #ffe2c4}
+.hero p{font-size:16px;line-height:1.55;color:var(--sub);margin:0;font-weight:600;max-width:62%}
+.hero .ch{position:absolute;right:30px;bottom:-42px;width:168px}
+h2{font-size:20px;margin:34px 0 12px;letter-spacing:-.3px}
+.ms{font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;-webkit-font-feature-settings:"liga";font-feature-settings:"liga";font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24}
+.ms.f{font-variation-settings:"FILL" 1,"wght" 400,"GRAD" 0,"opsz" 24}
+.rule{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rule div{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px 4px;text-align:center}
+.rule i{font-style:normal;display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin:0 auto;border-radius:50%;background:var(--ol);color:var(--o);font-weight:800;font-size:14px}
+.rule b{display:block;font-size:13px;margin-top:7px;line-height:1.35}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:22px 18px;margin-top:16px}
+.card .lab{display:inline-block;background:var(--b);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px;letter-spacing:.04em}
+.card h3{font-size:23px;line-height:1.3;margin:12px 0 6px;letter-spacing:-.3px}
+.card .when{font-size:15px;color:var(--mute);line-height:1.55;margin:0 0 16px;font-weight:600}
+.site{display:flex;align-items:center;gap:12px;background:var(--bl);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}
+.site .ms{font-size:34px;color:var(--b)}
+.site b{font-size:17px;display:block}.site small{color:var(--sub);font-size:13px;font-weight:600}
+.site em{font-style:normal;margin-left:auto;color:var(--b);font-weight:800;font-size:15px}
+.cmp{display:flex;gap:8px;margin-top:14px}
+.cmp div{flex:1;border-radius:14px;padding:12px;text-align:center}
+.cmp small{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;margin-bottom:8px}
+.cmp .ms{font-size:30px;margin:0 3px}
+.cmp .bad{background:#f2f4f6;color:var(--sub)}.cmp .bad small{color:#e5534b}
+.cmp .good{background:var(--bl);color:var(--b)}.cmp .good small{color:#2f9e5a}
+.tip{margin-top:12px;font-size:14px;line-height:1.65;color:var(--sub);font-weight:600}
+.tip b{color:var(--ink)}.tip a{color:var(--b);font-weight:800}
+.grp{margin-top:14px}
+.grp h4{margin:0 0 8px;font-size:15px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-family:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
+.chips button .ms{font-size:22px;color:var(--b)}
+.chips button.done{border-color:var(--o);background:var(--ol)}
+.chk{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:6px 16px;margin-top:4px}
+.chk div{display:flex;gap:10px;align-items:flex-start;padding:13px 0;font-size:15px;font-weight:600;line-height:1.55;border-bottom:1px solid #f2f4f6}
+.chk div:last-child{border-bottom:0}
+.chk svg{flex:none;width:20px;height:20px;stroke:var(--o);margin-top:2px}
+.chk code{font-family:inherit;background:var(--ol);color:var(--o);padding:1px 6px;border-radius:6px;font-weight:700;white-space:nowrap}
+.pal{display:flex;gap:10px;align-items:center;margin-top:14px}
+.pal span{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#fff;border:1.5px solid var(--line)}
+.pal .ms{font-size:30px}
+.pal p{margin:0;font-size:13px;color:var(--mute);font-weight:600;line-height:1.5}
+.end{margin-top:34px;background:var(--o);color:#fff;border-radius:24px;padding:24px 20px 78px;position:relative;overflow:hidden}
+.end h3{font-size:22px;line-height:1.35;margin:0 0 8px}
+.end p{font-size:15px;line-height:1.6;margin:0 0 16px;font-weight:600}
+.end a{display:inline-block;background:#fff;color:var(--o);font-weight:700;font-size:15px;padding:12px 18px;border-radius:12px;text-decoration:none}
+.end .ch{position:absolute;right:30px;bottom:-42px;width:168px}
+.note{font-size:12px;color:var(--mute);line-height:1.6;margin-top:18px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;font-size:14px;font-weight:600;padding:12px 18px;border-radius:12px;transition:.25s;opacity:0;white-space:nowrap}
+.toast.on{transform:translateX(-50%);opacity:1}
+@media (max-width:380px){.hero h1{font-size:27px}.hero .ch{width:148px;bottom:-37px;right:22px}.end .ch{width:148px;bottom:-37px;right:22px}.rule b{font-size:12px}}
+.pr{white-space:pre-wrap;word-break:keep-all;background:#f7f4ee;border-radius:14px;padding:14px;font-size:14.5px;line-height:1.7;font-weight:600;margin:0;font-family:inherit;color:var(--ink)}
+.copy{width:100%;margin-top:10px;border:0;background:var(--o);color:#fff;border-radius:12px;padding:13px;font:700 15px "Pretendard Variable",sans-serif;cursor:pointer}
+.shot{width:100%;border-radius:12px;border:1.5px solid var(--line);display:block}
+.cap{font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 6px}
+.site+.site{margin-top:8px}
+.cmd{white-space:pre-wrap;word-break:break-all;background:#17151c;color:#ffe9b8;border-radius:12px;padding:12px 14px;font:600 13.5px/1.6 Menlo,monospace;margin:0 0 8px}.warn{background:#fff3f0;border:1.5px solid #ffd2c9;color:#b3382a;border-radius:12px;padding:11px 13px;font-size:13.5px;font-weight:700;line-height:1.55;margin-top:12px}.n5{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--o);color:#fff;align-items:center;justify-content:center;font:800 15px Paperlogy;margin-right:8px;vertical-align:2px}</style></head><body><div class="wrap"><div class="brand">이디 · PPT 꿀팁<a href="https://www.instagram.com/ppt.edi/">@ppt.edi</a></div><section class="hero"><span class="tag">무료 자료</span><h1>클로드 PPT 도구<br><em>5개 설치 가이드</em></h1><p>복사해서 붙여 넣기만 하면 돼요</p><img class="ch" src="img/edi_char2.png" alt="이디 캐릭터"></section><section class="card"><span class="lab">먼저 읽어요</span><h3>이렇게 쓰는 도구예요</h3><div class="chk"><div><span>1~3번은 <b>클로드 코드(Claude Code)</b> 입력창에 한 줄씩 붙여 넣어요.</span></div><div><span>4번은 터미널, 5번은 클로드 코드 설정에 넣어요.</span></div><div><span>설치하고 나면 클로드에게 "이 도구로 발표 자료 만들어 줘"처럼 말하면 돼요.</span></div></div></section><section class="card"><span class="lab">SKILL</span><h3><span class="n5">1</span>document-skills</h3><p class="when">클로드 만든 회사(Anthropic)가 공개한 스킬 모음이에요. 파워포인트(.pptx) 파일도 만들 수 있어요.</p><pre class="cmd" id="c1_0">/plugin marketplace add anthropics/skills</pre><button class="copy" data-t="c1_0" style="margin:0 0 12px;padding:10px">복사하기</button><pre class="cmd" id="c1_1">/plugin install document-skills@anthropic-agent-skills</pre><button class="copy" data-t="c1_1" style="margin:0 0 12px;padding:10px">복사하기</button><a class="site" href="https://github.com/anthropics/skills" target="_blank" rel="noopener"><span style="font-size:28px;color:var(--b);font-weight:800">↗</span><span><b>공식 페이지</b><small>github.com/anthropics/skills</small></span><em>열기</em></a></section><section class="card"><span class="lab">SKILL</span><h3><span class="n5">2</span>ppt-master</h3><p class="when">문서나 주제를 주면 직접 고칠 수 있는 진짜 PPT 파일로 만들어 줘요.</p><pre class="cmd" id="c2_0">/plugin marketplace add hugohe3/ppt-master</pre><button class="copy" data-t="c2_0" style="margin:0 0 12px;padding:10px">복사하기</button><pre class="cmd" id="c2_1">/plugin install ppt-master@ppt-master</pre><button class="copy" data-t="c2_1" style="margin:0 0 12px;padding:10px">복사하기</button><a class="site" href="https://github.com/hugohe3/ppt-master" target="_blank" rel="noopener"><span style="font-size:28px;color:var(--b);font-weight:800">↗</span><span><b>공식 페이지</b><small>github.com/hugohe3/ppt-master</small></span><em>열기</em></a><p class="tip">공식 안내에 <b>파이썬(Python) 3.10~3.14</b>가 필요하다고 적혀 있어요. 자세한 설치법은 공식 페이지에서 확인하세요.</p></section><section class="card"><span class="lab">SKILL</span><h3><span class="n5">3</span>frontend-slides</h3><p class="when">화풍(스타일)을 먼저 골라 보고 그 느낌대로 웹 발표 자료를 만들어 줘요.</p><pre class="cmd" id="c3_0">/plugin marketplace add https://github.com/zarazhangrui/frontend-slides</pre><button class="copy" data-t="c3_0" style="margin:0 0 12px;padding:10px">복사하기</button><pre class="cmd" id="c3_1">/plugin install frontend-slides@frontend-slides</pre><button class="copy" data-t="c3_1" style="margin:0 0 12px;padding:10px">복사하기</button><a class="site" href="https://github.com/zarazhangrui/frontend-slides" target="_blank" rel="noopener"><span style="font-size:28px;color:var(--b);font-weight:800">↗</span><span><b>공식 페이지</b><small>github.com/zarazhangrui/frontend-slides</small></span><em>열기</em></a><p class="tip">두 줄은 <b>따로따로</b> 보내요. 첫 줄이 끝난 뒤에 두 번째 줄을 넣어요. 쓸 때는 <b>/frontend-slides:frontend-slides</b> 라고 입력해요.</p></section><section class="card"><span class="lab">TOOL</span><h3><span class="n5">4</span>slidev</h3><p class="when">글(마크다운)로 적으면 넘기는 발표 화면이 돼요.</p><pre class="cmd" id="c4_0">npm init slidev</pre><button class="copy" data-t="c4_0" style="margin:0 0 12px;padding:10px">복사하기</button><a class="site" href="https://github.com/slidevjs/slidev" target="_blank" rel="noopener"><span style="font-size:28px;color:var(--b);font-weight:800">↗</span><span><b>공식 페이지</b><small>github.com/slidevjs/slidev</small></span><em>열기</em></a><p class="tip">공식 안내에 <b>Node.js 22.12 이상</b>이 필요하다고 적혀 있어요.</p></section><section class="card"><span class="lab">MCP</span><h3><span class="n5">5</span>PowerPoint MCP</h3><p class="when">이미 있는 PPT 파일을 클로드가 열어서 고칠 수 있게 연결해요.</p><pre class="cmd" id="c5_0">claude mcp add ppt -- uvx --from office-powerpoint-mcp-server ppt_mcp_server</pre><button class="copy" data-t="c5_0" style="margin:0 0 12px;padding:10px">복사하기</button><a class="site" href="https://github.com/GongRzhe/Office-PowerPoint-MCP-Server" target="_blank" rel="noopener"><span style="font-size:28px;color:var(--b);font-weight:800">↗</span><span><b>공식 페이지</b><small>github.com/GongRzhe/Office-PowerPoint-MCP-Server</small></span><em>열기</em></a><div class="warn">이 저장소는 2026년 3월 3일에 만든 사람이 보관(아카이브) 처리해서, 지금은 읽기 전용이고 새 업데이트가 없어요.</div><p class="tip"><b>uvx</b>(uv)가 설치돼 있어야 해요. 공식 설명서에 적힌 설정 방식을 클로드 코드 명령으로 옮긴 거예요.</p></section><section class="end"><h3>PPT 만들 때<br>다시 꺼내 보세요</h3><p>다음 PPT 꿀팁도 받으려면<br>팔로우!</p><a href="https://www.instagram.com/ppt.edi/">@ppt.edi</a><img class="ch" src="img/edi_char2.png" alt=""></section><p class="note">설치 방법은 각 도구의 공식 설명서(2026-12-11 확인)를 바탕으로 했어요. 도구는 업데이트되면서 방법이 바뀔 수 있으니 안 되면 공식 페이지를 확인하세요. 결과는 쓸 때마다 달라질 수 있어요.</p></div><div class="toast" id="toast">복사 완료! 붙여 넣으세요</div><script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+ const t=document.getElementById(b.dataset.t).textContent;
+ try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+ const s=document.getElementById('toast');s.classList.add('on');setTimeout(()=>s.classList.remove('on'),1500);
+}));
+</script></body></html>
