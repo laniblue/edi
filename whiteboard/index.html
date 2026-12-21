@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>클로드 화이트보드로 회의록 → PPT · 이디</title>
-<meta name="description" content="회의록을 붙여 넣고 클로드 화이트보드로 정리한 뒤 PPT로 받는 순서">
+<meta name="description" content="회의 메모를 붙여 넣고 클로드 화이트보드로 정리한 뒤 PPT로 받는 순서 · 복사해서 쓰는 문장 모음">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <style>
 @font-face{font-family:Paperlogy;src:url(img/Paperlogy-7Bold.ttf);font-weight:700}
@@ -16,8 +16,9 @@ h1,h2,h3{font-family:Paperlogy,"Pretendard Variable",sans-serif}
 .hero h1{font-size:30px;line-height:1.3;margin:14px 0 10px;letter-spacing:-.5px}
 .hero h1 em{font-style:normal;color:var(--o);box-shadow:inset 0 -10px 0 #ffe2c4}
 .hero p{font-size:16px;line-height:1.55;color:var(--sub);margin:0;font-weight:600;max-width:64%}
+.hero .meta{font-size:12.5px;color:var(--mute);margin-top:10px;max-width:64%}
 .hero .ch{position:absolute;right:26px;bottom:-42px;width:160px}
-h2{font-size:20px;margin:34px 0 12px}
+h2{font-size:20px;margin:36px 0 12px}
 .how{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.7;font-weight:600;color:var(--sub)}
 .how b{color:var(--ink)}
 .idx{display:grid;grid-template-columns:1fr 1fr;gap:6px}
@@ -26,62 +27,228 @@ h2{font-size:20px;margin:34px 0 12px}
 .card{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:20px 18px;margin-top:14px}
 .card .lab{display:inline-block;background:var(--b);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px}
 .card h3{font-size:22px;margin:10px 0 4px}
+.card h4{font-size:16px;margin:20px 0 6px}
 .card .when{font-size:14px;color:var(--mute);margin:0 0 12px;font-weight:600}
+.card p.t{font-size:15px;line-height:1.65;color:var(--sub);font-weight:600;margin:8px 0}
+.card ul{margin:10px 0 0;padding-left:18px;font-size:14.5px;line-height:1.65;color:var(--sub);font-weight:600}
+.card ul b{color:var(--ink)}
 .shape{background:var(--bl);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.6;font-weight:600}
 .shape b{display:block;color:var(--b);font-size:12px;margin-bottom:2px}
-details{margin-top:10px}summary{font-size:13px;color:var(--sub);font-weight:700;cursor:pointer}
-pre{white-space:pre-wrap;font:13px/1.6 "Pretendard Variable",sans-serif;background:#f6f7f9;border-radius:12px;padding:12px;color:var(--sub)}
-.cp{margin-top:12px;width:100%;border:0;border-radius:14px;background:var(--ink);color:#fff;font:700 16px "Pretendard Variable",sans-serif;padding:14px}
+details{margin-top:12px;background:#fffaf2;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+summary{font-size:15px;color:var(--ink);font-weight:700;cursor:pointer}
+details p{font-size:14.5px;line-height:1.65;color:var(--sub);font-weight:600;margin:10px 0 0}
+pre{white-space:pre-wrap;font:14px/1.6 "Pretendard Variable",sans-serif;background:#f6f7f9;border-radius:12px;padding:12px;color:var(--ink);margin:10px 0 0}
+.cp{margin-top:8px;width:100%;border:0;border-radius:14px;background:var(--ink);color:#fff;font:700 15px "Pretendard Variable",sans-serif;padding:12px}
 .cp.ok{background:var(--o)}
 .foot{text-align:center;color:var(--mute);font-size:13px;margin-top:30px;font-weight:600}
-.warn{background:#fff;border:1.5px dashed #f0b27a;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.65;font-weight:600;color:var(--sub)}
-.ok{font-size:14px;color:#1f9d55;font-weight:700;margin-top:10px}
-</style><body><div class="wrap">
+.warn{background:#fff;border:1.5px dashed #f0b27a;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.7;font-weight:600;color:var(--sub)}
+.good{font-size:14px;color:#1f9d55;font-weight:700;margin-top:10px;line-height:1.6}
+figure{margin:14px 0 0}
+figure img{width:100%;border-radius:14px;border:1.5px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--mute);margin-top:6px;line-height:1.5;font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:13.5px;line-height:1.5}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{background:var(--ol);color:var(--ink);font-weight:700}
+td{color:var(--sub);font-weight:600}
+.tbox{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+.video{position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:2.5px solid var(--ink);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.src{font-size:12.5px;color:var(--mute);margin-top:6px;font-weight:600}
+</style></head><body><div class="wrap">
 <div class="brand">@ppt.edi</div>
-<div class="hero"><span class="tag">PPT TIP</span><h1>회의록 넣고<br><em>PPT까지</em> 끝내기</h1>
-<p>클로드 새 기능 화이트보드로 회의록을 정리하고, 그대로 PPT로 받는 순서예요.</p><img class="ch" src="img/edi_char2.png" alt=""></div>
-<h2>먼저 알아둘 것</h2>
-<div class="how"><b>1.</b> 화이트보드(Claude Whiteboards)는 클로드 앱의 Artifacts 안에 있는 보드예요. 말로 시키면 카드·화살표·묶음으로 그려 줘요.<br><b>2.</b> 보드는 그림(PNG)으로만 저장돼요. PPT는 보드를 <b>발표 자료로 바꾼 다음</b> 거기서 받아요.<br><b>3.</b> 아직 베타라서 메뉴 이름이나 위치가 바뀔 수 있어요.</div>
-<h2>순서</h2>
-<div class="card" id="s1"><span class="lab">STEP 1 · 시작</span><h3>화이트보드 열기</h3><p class="when">새 채팅에서 말하거나, 메뉴에서 눌러요</p>
-<div class="shape"><b>어디서</b>새 채팅 또는 왼쪽 「Artifacts」 › 「Whiteboard」</div>
-<pre>화이트보드 시작해 줘. [이번 회의 주제]를 정리할 거야.</pre><button class="cp" data-t="화이트보드 시작해 줘. [이번 회의 주제]를 정리할 거야.">문장 복사</button>
-<p class="ok">✓ 채팅 옆에 빈 보드가 열려요.</p></div>
-<div class="card" id="s2"><span class="lab">STEP 2 · 정리</span><h3>회의록 붙여 넣기</h3><p class="when">받아 적은 그대로 넣어도 돼요</p>
-<div class="shape"><b>어디서</b>보드</div>
+<div class="hero"><span class="tag">CLAUDE TIP</span><h1>회의록 넣고<br><em>PPT까지</em> 끝내기</h1>
+<p>회의 메모를 붙여 넣으면 클로드가 보드로 그려 주고, 그 보드를 PPT 파일로 받을 수 있어요.</p>
+<p class="meta">2026-11-20 공식 도움말 기준 · 2026-11-10 베타 출시 · 웹·데스크톱·모바일 · 설치 없음</p>
+<img class="ch" src="img/edi_char2.png" alt=""></div>
+
+<h2>먼저 알아둘 세 가지</h2>
+<div class="how"><b>1.</b> 새 기능 이름은 <b>Claude Whiteboards</b>예요. 클로드 앱의 Artifacts 안에 새로 들어온 보드고, 말하거나 적으면 클로드가 도형·화살표·묶음으로 그려 줘요.<br><b>2.</b> 보드 자체는 그림 파일(PNG)로만 저장돼요. PPT가 필요하면 보드를 <b>발표 자료로 바꾼 다음</b> 거기서 PowerPoint로 받아요. (STEP 6)<br><b>3.</b> 아직 베타라서 메뉴 이름과 위치가 바뀔 수 있어요. 요금제와 제한은 맨 아래 「꼭 알아둘 것」에 있어요.<br><br>복사할 문장은 전부 회색 칸에 따로 넣어 뒀어요. [ ] 안은 내 내용으로 바꿔 쓰세요.</div>
+
+<h2>바로 가기</h2>
+<div class="idx">
+<a href="#glance"><i>●</i>한눈에 보기</a><a href="#video"><i>●</i>공식 영상</a>
+<a href="#s1"><i>1</i>보드 시작하기</a><a href="#s2"><i>2</i>회의 메모 넣기</a>
+<a href="#s3"><i>3</i>다시 정리하기</a><a href="#s4"><i>4</i>빠진 것 찾기</a>
+<a href="#s5"><i>5</i>팀원 초대</a><a href="#s6"><i>6</i>PPT로 저장</a>
+<a href="#more"><i>●</i>내 업무에 쓰기</a><a href="#faq"><i>●</i>자주 막히는 곳</a>
+</div>
+
+<h2 id="glance">한눈에 보기</h2>
+<div class="tbox"><table>
+<tr><th>#</th><th>이럴 때</th><th>이렇게 말해요</th></tr>
+<tr><td>1</td><td>회의록만 넣으면 PPT까지</td><td>화이트보드 시작해 줘</td></tr>
+<tr><td>2</td><td>딸깍으로 회의록 정리</td><td>이 회의록으로 타임라인을 그려 줘</td></tr>
+<tr><td>3</td><td>팀원이랑 같이 다듬기</td><td>여기서 빠진 내용 있어?</td></tr>
+<tr><td>4</td><td>순서는 말로 바꾸기</td><td>하기 쉬운 순서대로 나눠 줘</td></tr>
+<tr><td>5</td><td>다 됐으면 PPT로</td><td>이 보드로 PPT 3장 만들어 줘</td></tr>
+</table></div>
+<details><summary>💡 요약이랑 뭐가 달라요?</summary>
+<p>• 요약은 글로 끝나요. 누가 언제까지 뭘 하는지 다시 읽어서 찾아야 해요.<br>• 보드는 자리가 보여요. 할 일이 카드가 되고, 먼저 할 일에서 다음 할 일로 화살표가 이어져요. 담당자나 날짜가 비어 있는 카드가 바로 눈에 들어와요.<br>• 보드는 계속 고칠 수 있어요. 카드를 옮기고, 클로드에게 다시 묶어 달라고 하고, 팀원이 같이 들어와서 고쳐요.</p></details>
+
+<h2 id="video">공식 영상으로 먼저 보기</h2>
+<div class="video"><iframe src="https://www.youtube.com/embed/YewAJPawE7I?start=10" title="Introducing Claude Whiteboards, Sheets, and Data" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="src">출처: Claude 공식 유튜브 「Introducing Claude Whiteboards, Sheets, and Data」 (2026-11-10). 10초부터 23초까지가 화이트보드 장면이에요.</p>
+
+<h2>순서 한눈에 보기</h2>
+<div class="tbox"><table>
+<tr><th>단계</th><th>어디서</th><th>할 일</th><th>결과</th></tr>
+<tr><td>1</td><td>채팅 또는 「Artifacts」 탭</td><td>화이트보드 시작</td><td>빈 보드</td></tr>
+<tr><td>2</td><td>보드</td><td>회의 메모 붙여 넣기</td><td>담당자·마감일 카드</td></tr>
+<tr><td>3</td><td>보드</td><td>순서·주제별로 다시 정리</td><td>화살표로 이어진 일정</td></tr>
+<tr><td>4</td><td>보드</td><td>빠진 것 찾기</td><td>클로드 제안이 추가된 보드</td></tr>
+<tr><td>5</td><td>보드 오른쪽 위 「Share」</td><td>팀원 초대</td><td>같이 고치는 보드</td></tr>
+<tr><td>6</td><td>보드 → 발표 자료</td><td>자료로 바꾸고 PowerPoint로 저장</td><td>PPT 파일</td></tr>
+</table></div>
+
+<h2>따라 하기</h2>
+<div class="card" id="s1"><span class="lab">STEP 1 · 시작</span><h3>화이트보드 시작하기</h3><p class="when">채팅 또는 Artifacts 탭</p>
+<div class="shape"><b>방법 A</b>새 채팅에서 아래처럼 말해요</div>
+<pre>화이트보드 시작해 줘. [신제품 출시 준비]를 정리할 거야.</pre>
+<div class="shape" style="margin-top:12px"><b>방법 B</b>왼쪽 메뉴 「Artifacts」 탭 › 「Whiteboard」 타일을 누르고, 뭘 정리할지 적어서 보내요</div>
+<ul><li><b>말로 해도 돼요:</b> 보내기 버튼 옆 마이크를 누르면 말로 적을 수 있어요. 보드에 직접 그리거나 사진·영상을 올릴 수도 있어요.</li></ul>
+<p class="good">✓ 채팅 옆에 보드가 열려요. 만든 보드는 전부 「Artifacts」 탭에 저장돼요.</p>
+<figure><img src="img/shot1.jpg" alt="클로드가 그린 보드" loading="lazy"><figcaption>클로드가 그린 보드. 할 일이 카드가 되고 날짜순으로 이어져요. 아래 가운데에 도구 모음과 「Ask Claude」가 있어요 (출처: Claude 공식 영상)</figcaption></figure></div>
+
+<div class="card" id="s2"><span class="lab">STEP 2 · 정리</span><h3>회의 메모 붙여 넣기</h3><p class="when">보드에서 · 받아 적은 그대로 넣어도 돼요</p>
+<p class="t">내 회의록이나 회의 메모를 통째로 복사해서 붙여 넣은 다음 이렇게 말해요.</p>
 <pre>이 회의 메모를 보드에 정리해 줘.
 할 일마다 카드 하나로 만들고, 담당자와 마감일을 적어 줘.
-회의에서 안 정한 건 지어내지 말고 '미정'이라고 적어 줘.</pre><button class="cp" data-t="이 회의 메모를 보드에 정리해 줘.
-할 일마다 카드 하나로 만들고, 담당자와 마감일을 적어 줘.
-회의에서 안 정한 건 지어내지 말고 '미정'이라고 적어 줘.">문장 복사</button>
-<p class="ok">✓ 할 일이 카드로 나뉘고 담당자·마감일이 붙어요.</p><p class="when" style="margin-top:8px">'미정'을 꼭 시켜 주세요. 안 그러면 빈칸을 그럴듯하게 채울 수 있어요.</p></div>
-<div class="card" id="s3"><span class="lab">STEP 3 · 타임라인</span><h3>날짜순으로 그리기</h3><p class="when">일정이 중요한 회의일 때</p>
-<div class="shape"><b>어디서</b>보드</div>
+안 정한 건 지어내지 말고 '미정'이라고 적어 줘.</pre>
+<p class="good">✓ 할 일이 카드로 나뉘고 담당자와 마감일이 붙어요. 회의에서 안 정한 칸은 '미정'으로 보여요.</p>
+<ul><li><b>왜 '미정'을 시키나요:</b> 따로 말하지 않으면 클로드가 빈칸을 그럴듯하게 채울 수 있어요. 비워 둬야 다음 회의에서 뭘 정해야 하는지 보여요.</li></ul>
+<figure><img src="img/shot2.jpg" alt="보드에서 클로드에게 요청하는 모습" loading="lazy"><figcaption>보드 위에서 클로드에게 요청을 적는 모습. 「Send to Claude」가 켜진 채로 보내면 클로드가 보드에 그려요 (출처: Claude 공식 영상)</figcaption></figure>
+<h4>타임라인으로 받고 싶을 때</h4>
 <pre>이 회의록으로 타임라인을 그려 줘.
 오늘부터 [마감일]까지 날짜순으로 놓고, 카드마다 담당자를 적어 줘.
-날짜가 없는 일은 '날짜 미정'으로 따로 모아 줘.</pre><button class="cp" data-t="이 회의록으로 타임라인을 그려 줘.
-오늘부터 [마감일]까지 날짜순으로 놓고, 카드마다 담당자를 적어 줘.
-날짜가 없는 일은 '날짜 미정'으로 따로 모아 줘.">문장 복사</button>
-<p class="ok">✓ 카드가 날짜순으로 이어져요.</p></div>
-<div class="card" id="s4"><span class="lab">STEP 4 · 다시 묶기</span><h3>순서는 말로 바꾸기</h3><p class="when">같은 보드를 다른 기준으로</p>
-<div class="shape"><b>어디서</b>보드</div>
-<pre>이 카드들을 바로 할 수 있는 것, 준비가 필요한 것, 결정이 먼저 필요한 것으로 나눠 줘.</pre><button class="cp" data-t="이 카드들을 바로 할 수 있는 것, 준비가 필요한 것, 결정이 먼저 필요한 것으로 나눠 줘.">문장 복사</button>
-<pre>카드를 담당자별로 묶어 줘. 담당자가 없는 카드는 '담당 미정'에 모아 줘.</pre><button class="cp" data-t="카드를 담당자별로 묶어 줘. 담당자가 없는 카드는 '담당 미정'에 모아 줘.">문장 복사</button>
-<pre>이 보드에서 빠진 일이 있는지 찾아서, 네가 추가한 카드라고 표시해 줘.</pre><button class="cp" data-t="이 보드에서 빠진 일이 있는지 찾아서, 네가 추가한 카드라고 표시해 줘.">문장 복사</button>
-<p class="ok">✓ 카드가 다시 놓이고 묶음 이름이 붙어요. 직접 끌어서 옮겨도 돼요.</p></div>
-<div class="card" id="s5"><span class="lab">STEP 5 · 같이</span><h3>팀원 초대하기</h3><p class="when">같은 보드를 동시에 고쳐요</p>
-<div class="shape"><b>어디서</b>보드 오른쪽 위 「Share」</div>
-<p class="ok">✓ 초대한 사람이 들어오면 카드를 옮기는 게 바로 보여요. 초대받는 사람도 클로드 계정이 있어야 해요.</p></div>
-<div class="card" id="s6"><span class="lab">STEP 6 · PPT</span><h3>발표 자료로 바꾸고 PPT로 받기</h3><p class="when">보드가 열린 채팅에서</p>
-<div class="shape"><b>어디서</b>① 채팅에서 말하기 → ② 만들어진 발표 자료의 「Share」 또는 제목 메뉴 › 「Export」(「Download」로 보일 수도 있어요) → 「PowerPoint」</div>
+회의록에 없는 날짜는 지어내지 말고 '날짜 미정'으로 따로 모아 줘.</pre>
+<details><summary>🗓️ 주간 회의록이라면</summary>
+<pre>이 주간 회의록을 보드에 정리해 줘.
+[이번 주에 끝난 일 / 다음 주에 할 일 / 막혀 있는 일] 세 묶음으로 나누고,
+다음 주에 할 일에는 담당자와 마감일을 적어 줘.</pre></details>
+<details><summary>💡 기획·아이디어 회의록이라면</summary>
+<pre>이 회의록에서 나온 아이디어를 카드 하나씩으로 적어 줘.
+비슷한 것끼리 묶고 묶음마다 이름을 붙여 줘.
+회의에서 결정된 것은 따로 표시해 줘.</pre></details>
+<details><summary>🤝 고객·거래처 미팅 회의록이라면</summary>
+<pre>이 미팅 회의록을 보드에 정리해 줘.
+[상대가 요청한 것 / 우리가 약속한 것 / 아직 답을 못 준 것]으로 나누고,
+약속한 것에는 언제까지 누가 하는지 적어 줘.</pre></details></div>
+
+<div class="card" id="s3"><span class="lab">STEP 3 · 다시 묶기</span><h3>다시 정리하기</h3><p class="when">같은 보드를 다른 기준으로</p>
+<p class="t">공식 도움말 기준으로 주제별로 묶기와 타임라인으로 바꾸기가 돼요.</p>
+<h4>순서대로 잇기</h4>
+<pre>먼저 끝내야 다음 일을 할 수 있는 순서대로 카드를 놓고, 화살표로 이어 줘.
+[마감일]을 맨 끝에 두고 거꾸로 맞춰 줘.</pre>
+<h4>주제별로 묶기</h4>
+<pre>카드를 [제작 / 홍보 / 결정할 것] 세 묶음으로 나눠 줘.</pre>
+<h4>쉬운 것부터</h4>
+<pre>이 카드들을 바로 할 수 있는 것, 준비가 필요한 것, 결정이 먼저 필요한 것으로 나눠 줘.</pre>
+<h4>담당자별로</h4>
+<pre>카드를 담당자별로 묶어 줘. 담당자가 없는 카드는 '담당 미정' 묶음에 모아 줘.</pre>
+<h4>급한 것과 중요한 것으로</h4>
+<pre>카드를 [이번 주 안에 / 이번 달 안에 / 나중에] 세 줄로 다시 놓아 줘.
+각 줄 안에서는 마감이 빠른 것을 위로 올려 줘.</pre>
+<h4>회의 안건 순서로</h4>
+<pre>다음 회의에서 이야기할 순서대로 카드를 다시 놓아 줘.
+결정이 필요한 것을 맨 앞에, 공유만 하면 되는 것을 뒤에 두고 번호를 붙여 줘.</pre>
+<p class="good">✓ 카드가 다시 놓이고 묶음 이름이 붙어요. 마음에 안 들면 카드를 직접 끌어서 옮겨도 돼요.</p>
+<figure><img src="img/shot3.jpg" alt="세 묶음으로 정렬된 메모" loading="lazy"><figcaption>흩어져 있던 메모가 Easiest · Medium · Hardest(쉬움 · 보통 · 어려움) 세 묶음으로 정렬된 모습 (출처: Claude 공식 영상)</figcaption></figure></div>
+
+<div class="card" id="s4"><span class="lab">STEP 4 · 점검</span><h3>빠진 것 찾기</h3><p class="when">보드에서</p>
+<pre>이 보드에서 빠진 일이 있는지 찾아 줘.
+있으면 보드에 카드로 추가하고, 네가 추가한 카드라고 표시해 줘.</pre>
+<p class="good">✓ 클로드의 제안이 보드에 추가돼요. 필요 없는 카드는 지우면 돼요.</p>
+<ul><li><b>한 구역만 묻기:</b> 보드에서 일부를 드래그해서 선택하면, 그 부분에 대해서만 물어볼 수 있어요.</li></ul>
+<pre>(궁금한 묶음을 드래그한 뒤) 여기서 먼저 확인할 게 있어?</pre>
+<details><summary>🔍 빠진 것을 더 잘 찾는 질문 3개</summary>
+<p>서로 부딪히는 일정 찾기</p>
+<pre>이 보드에서 마감이 서로 부딪히거나, 앞의 일이 안 끝나면 시작할 수 없는 카드를 찾아서 표시해 줘.</pre>
+<p>결정이 필요한 것만 모으기</p>
+<pre>아직 결정이 안 난 것만 모아서 '다음 회의에서 정할 것' 묶음을 만들어 줘.
+카드마다 누가 결정해야 하는지 적어 줘.</pre>
+<p>한 사람에게 몰린 일 찾기</p>
+<pre>담당자별로 카드가 몇 개인지 세어 주고, 한 사람에게 너무 몰린 곳이 있으면 알려 줘.</pre></details>
+<div class="warn" style="margin-top:12px">💡 클로드는 보드 위에 있는 내용만 보고 답해요. 노션이나 메일처럼 연결해 둔 앱의 내용은 보드에서 참고하지 않아요. 필요한 자료는 보드에 직접 붙여 넣어 주세요.</div></div>
+
+<div class="card" id="s5"><span class="lab">STEP 5 · 같이</span><h3>팀원 초대하기</h3><p class="when">보드 오른쪽 위 「Share」</p>
+<ul><li><b>할 일:</b> 같이 볼 사람을 초대해요. 초대받는 사람도 클로드 계정이 있어야 해요.</li>
+<li><b>따라가기:</b> 팀원이 보드 어디를 보고 있는지 따라갈 수 있어요. 설명 듣는 사람이 화면을 찾아 헤맬 일이 없어요.</li>
+<li><b>회사 밖 사람:</b> 이메일로 초대할 수 있어요. Team·Enterprise 요금제는 관리자가 「Organization settings」 › 「Artifacts」에서 외부 이메일 초대를 켜 둬야 해요.</li></ul>
+<p class="good">✓ 초대한 사람이 같은 보드에 들어와요. 모두가 동시에 고칠 수 있고, 카드를 옮기면 바로 보여요.</p>
+<figure><img src="img/shot4.jpg" alt="여러 사람이 같은 보드에 메모하는 모습" loading="lazy"><figcaption>여러 사람이 같은 보드에 메모를 붙이는 모습. 이름표가 붙은 커서로 누가 어디를 보는지 보여요 (출처: Claude 공식 영상)</figcaption></figure></div>
+
+<div class="card" id="s6"><span class="lab">STEP 6 · PPT</span><h3>발표 자료로 바꾸고 PPT로 저장하기</h3><p class="when">① 보드가 열린 채팅에서 → ② 만들어진 발표 자료에서</p>
+<h4>① 보드를 발표 자료로 바꾸기</h4>
+<p class="t">아래처럼 말하면 클로드가 Claude Slides로 발표 자료를 만들어 줘요.</p>
 <pre>이 보드로 PPT 3장 만들어 줘.
-1장은 전체 일정, 2장은 담당자별 할 일, 3장은 아직 못 정한 것으로 해 줘.</pre><button class="cp" data-t="이 보드로 PPT 3장 만들어 줘.
-1장은 전체 일정, 2장은 담당자별 할 일, 3장은 아직 못 정한 것으로 해 줘.">문장 복사</button>
-<pre>이 보드를 PPT 한 장으로 요약해 줘. 누가 언제까지 뭘 하는지 표로 넣어 줘.</pre><button class="cp" data-t="이 보드를 PPT 한 장으로 요약해 줘. 누가 언제까지 뭘 하는지 표로 넣어 줘.">문장 복사</button>
-<p class="ok">✓ PPT 파일이 내려받아져요. PDF로도 받을 수 있어요.</p><p class="when" style="margin-top:8px">보드의 Export에는 PNG만 있어요. PowerPoint는 발표 자료 쪽에 있어요. PPT로 받으면 차트·도형은 그림으로 바뀌고 전환 효과는 빠져요.</p></div>
+1장은 전체 일정, 2장은 담당자별 할 일, 3장은 아직 못 정한 것과 결정이 필요한 날짜로 해 줘.</pre>
+<figure><img src="img/shot5.jpg" alt="채팅 옆에 열린 발표 자료" loading="lazy"><figcaption>클로드가 만든 발표 자료가 채팅 옆에 열린 모습. 아래에 슬라이드 목록이 있어요 (출처: Claude 공식 영상)</figcaption></figure>
+<h4>용도에 맞게 골라 쓰기</h4>
+<p class="t">팀장 보고용</p><pre>이 보드로 PPT 3장 만들어 줘. 결론 한 장, 일정 한 장, 결정이 필요한 것 한 장으로 해 줘.</pre>
+<p class="t">다음 회의 안건용</p><pre>이 보드로 다음 회의 안건 PPT를 만들어 줘. 안건 하나에 한 장씩, 맨 앞에 오늘 정할 것 목록을 넣어 줘.</pre>
+<p class="t">한 장 요약</p><pre>이 보드를 PPT 한 장으로 요약해 줘. 누가 언제까지 뭘 하는지 표로 넣어 줘.</pre>
+<p class="t">팀 전체 공유용</p><pre>이 보드로 PPT 5장 만들어 줘. 회의에 없던 사람도 이해하게 배경을 한 장 넣어 줘.</pre>
+<details><summary>✏️ 만들어진 PPT 다듬는 한마디 4개</summary>
+<p>만들어진 슬라이드는 클로드 안에서 바로 고칠 수 있어요. 글자를 직접 눌러 고쳐도 되고, 아래처럼 말로 시켜도 돼요.</p>
+<pre>슬라이드마다 글을 절반으로 줄여 줘. 한 장에 핵심 문장 하나만 크게 남겨 줘.</pre>
+<pre>2장의 할 일 목록을 담당자별 표로 바꿔 줘.</pre>
+<pre>맨 뒤에 '다음 회의까지 할 일' 한 장을 추가해 줘.</pre>
+<pre>전체 말투를 보고용으로 다듬어 줘. 숫자와 날짜는 회의록에 있는 그대로 두고 바꾸지 마.</pre></details>
+<p class="t" style="margin-top:14px">문서가 필요하면 이렇게 말해요.</p>
+<pre>이 보드를 프로젝트 계획서로 바꿔 줘.</pre>
+<h4>② PowerPoint로 저장하기</h4>
+<ul><li><b>주의:</b> 화이트보드 안의 「Share」 › 「Export」에는 PNG만 있어요. PowerPoint는 보드가 아니라 ①에서 만든 발표 자료 쪽에 있어요.</li>
+<li><b>어디서:</b> 발표 자료를 열고 「Share」 또는 제목 메뉴 › 「Export」. 화면에 따라 「Download」로 보일 수도 있어요.</li>
+<li><b>할 일:</b> 「PowerPoint」를 골라요. PDF로도 받을 수 있고, 구글 슬라이드로 보낼 수도 있어요.</li>
+<li><b>파일 없이 바로 보여 주기:</b> 만들어진 슬라이드는 클로드 안에서 바로 재생할 수 있어요. 회의 화면에 띄워서 그대로 넘기면 돼요.</li>
+<li><b>발표 자료가 안 열리면:</b> "이 보드를 .pptx 파일로 만들어 줘"처럼 파일 형식을 직접 말해 보세요.</li>
+<li><b>알아둘 점:</b> PowerPoint로 받으면 차트·아이콘·도형은 그림으로 바뀌고 슬라이드 전환 효과는 빠져요.</li>
+<li><b>글꼴:</b> 지금 글꼴을 그대로 두는 방식과 기본 글꼴로 바꾸는 방식 중에 고를 수 있어요. 다른 컴퓨터에서 열 거면 기본 글꼴이 안전해요.</li></ul>
+<p class="good">✓ PPT 파일이 내려받아져요.</p>
+<figure><img src="img/shot6.jpg" alt="발표 자료 오른쪽 위 버튼" loading="lazy"><figcaption>발표 자료 오른쪽 위의 버튼들. 아래 화살표는 내려받기, 세모는 재생, 위쪽에 「Share」가 있어요 (출처: Claude 공식 영상)</figcaption></figure>
+<h4>저장 형식 정리</h4>
+<div class="tbox"><table>
+<tr><th>저장하려는 것</th><th>어디서</th><th>형식</th></tr>
+<tr><td>보드 그림 그대로</td><td>보드의 「Share」 › 「Export」</td><td>PNG</td></tr>
+<tr><td>발표 자료</td><td>자료의 「Share」 또는 제목 메뉴 › 「Export」(또는 「Download」)</td><td>PowerPoint, PDF, Google Slides</td></tr>
+<tr><td>다른 보드 도구로</td><td>보드의 「Send to」</td><td>Lucid, Miro, Zoho Vani</td></tr>
+</table></div></div>
+
+<h2 id="more">내 업무에 바꿔 쓰기</h2>
+<div class="how">회의 메모 말고도, 순서나 묶음이 필요한 일이면 같은 방식으로 쓸 수 있어요.</div>
+<details><summary>📅 행사·여행 준비</summary>
+<pre>화이트보드 시작해 줘. [12월 송년회] 준비를 그림 타임라인으로 정리해 줘.
+장소 예약부터 당일까지 해야 할 일을 날짜순으로 놓고, 누가 맡을지 빈칸으로 남겨 줘.</pre></details>
+<details><summary>🧠 아이디어 회의</summary>
+<pre>화이트보드 시작해 줘. 주제는 [신메뉴 아이디어]야.
+내가 생각나는 대로 적을 테니, 다 적으면 비슷한 것끼리 묶고 묶음마다 이름을 붙여 줘.</pre></details>
+<details><summary>🪞 프로젝트 돌아보기</summary>
+<pre>이번 프로젝트에서 잘된 점, 아쉬운 점, 다음에 바꿀 점을 적은 메모야. (메모 붙여 넣기)
+보드에 주제별로 묶고, 사람마다 다음에 할 일을 하나씩 뽑아 줘.</pre></details>
+<details><summary>🧭 일의 흐름 그리기</summary>
+<pre>[주문이 들어와서 배송될 때까지] 과정을 화이트보드에 흐름도로 그려 줘.
+단계마다 누가 하는지 적고, 자주 막히는 단계는 색을 다르게 해 줘.</pre></details>
+
+<h2 id="faq">자주 막히는 부분</h2>
+<details><summary>「Whiteboard」 타일이 안 보여요</summary><p>베타 기능이라 유료 요금제에서 먼저 열렸어요. 회사 계정(Enterprise)은 관리자가 「Organization settings」 › 「Artifacts」에서 켜야 보여요. 타일이 없어도 채팅에서 "화이트보드 시작해 줘"라고 말해 보세요.</p></details>
+<details><summary>보드에서 바로 PPT로 저장이 안 돼요</summary><p>보드 자체는 PNG로만 저장돼요. 먼저 "이 보드로 발표 자료 만들어 줘"라고 해서 자료를 만들고, 그 자료에서 「Export」 › 「PowerPoint」를 눌러요.</p></details>
+<details><summary>클로드가 담당자나 날짜를 지어냈어요</summary><p>"메모에 없는 담당자와 날짜는 지우고 '미정'으로 바꿔 줘"라고 다시 말해요. 처음 시킬 때 '안 정한 건 미정으로'를 같이 적으면 덜 생겨요.</p></details>
+<details><summary>초대한 팀원이 못 들어와요</summary><p>초대받는 사람도 클로드 계정이 있어야 해요. 회사 밖 사람이면 관리자 설정에서 외부 이메일 초대가 켜져 있는지 확인해요.</p></details>
+<details><summary>노션에 있는 자료를 보드가 못 읽어요</summary><p>보드에서는 클로드가 연결 앱의 내용을 참고하지 않아요. 필요한 내용을 복사해서 보드에 붙여 넣어 주세요.</p></details>
+
 <h2>꼭 알아둘 것</h2>
-<div class="warn">• 쓸 수 있는 요금제: Pro, Max, Ultra, Team, Enterprise (웹·데스크톱·모바일)<br>• 화이트보드에서 클로드가 한 일도 내 사용량에 들어가요.<br>• 클로드는 보드 위 내용만 봐요. 노션·메일 같은 연결 앱 내용은 보드에 직접 붙여 넣어 주세요.<br>• 2026년 11월 공개된 베타 기능 기준이라, 바뀔 수 있어요.</div>
+<div class="warn">베타 기능이라 조건이 바뀔 수 있어요. 아래는 2026년 11월 20일 공식 도움말 기준이에요.<br><br>
+• <b>쓸 수 있는 요금제:</b> Pro, Max, Ultra, Team, Enterprise. 웹·데스크톱 앱·모바일 앱에서 돼요.<br>
+• <b>회사 계정:</b> Team은 기본으로 켜져 있고, Enterprise는 관리자가 켜야 해요.<br>
+• <b>사용량:</b> 화이트보드에서 클로드가 한 일도 내 요금제 사용량에 포함돼요.<br>
+• <b>연결 앱:</b> 클로드는 보드 위 내용만 봐요. 연결해 둔 앱의 내용은 참고하지 않아요.<br>
+• <b>확인한 범위:</b> 만드는 법, 정리 기능, 공유, 저장 형식, 요금제는 공식 도움말과 공식 발표 글, 협업 튜토리얼 기준이에요.</div>
+
+<h2>오늘은 하나만 해 보세요</h2>
+<div class="how">지난 회의록 하나를 붙여 넣고 보드를 만들어 보는 것.<br>카드와 화살표로 정리된 걸 한 번 보면, 다음 회의부터는 메모를 그냥 붙이게 될 거예요.</div>
 <p class="foot">결과는 클로드 답에 따라 조금씩 달라질 수 있어요.<br>@ppt.edi</p>
 </div>
-<script>document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.t).then(()=>{b.textContent='복사했어요';b.classList.add('ok');setTimeout(()=>{b.textContent='문장 복사';b.classList.remove('ok')},1500)})})</script>
+<script>
+document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='문장 복사';b.onclick=()=>{navigator.clipboard.writeText(p.textContent.trim()).then(()=>{b.textContent='복사했어요';b.classList.add('ok');setTimeout(()=>{b.textContent='문장 복사';b.classList.remove('ok')},1500)})};p.after(b)});
+</script>
 </body></html>
