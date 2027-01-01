@@ -1,0 +1,73 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드로 취업 준비 자동화 · 이디</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+@font-face{font-family:Paperlogy;src:url(../reference/img/Paperlogy-7Bold.ttf);font-weight:700}
+:root{--o:#ff7a1a;--ol:#fff0e0;--ink:#191f28;--sub:#4e5968;--mute:#8b95a1;--line:#ece6da;--bg:#fff7e8;--b:#2f6bff;--bl:#e9efff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(#f3e6cc 1.4px,transparent 1.6px) 0 0/18px 18px;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 60px}
+h1,h2,h3{font-family:Paperlogy,"Pretendard Variable",sans-serif}
+.brand{font-size:14px;font-weight:700;color:var(--o)}
+.hero{margin-top:18px;background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:26px 22px 150px;position:relative;overflow:hidden}
+.tag{display:inline-block;background:var(--o);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.hero h1{font-size:30px;line-height:1.3;margin:14px 0 10px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--o);box-shadow:inset 0 -10px 0 #ffe2c4}
+.hero p{font-size:16px;line-height:1.55;color:var(--sub);margin:0;font-weight:600;max-width:64%}
+.hero .meta{font-size:12.5px;color:var(--mute);margin-top:10px;max-width:64%}
+.hero .ch{position:absolute;right:26px;bottom:-42px;width:160px}
+h2{font-size:20px;margin:36px 0 12px}
+.how{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.7;font-weight:600;color:var(--sub)}
+.how b{color:var(--ink)}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.idx a{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+.idx i{font-style:normal;color:var(--o);margin-right:6px}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:24px;padding:20px 18px;margin-top:14px}
+.card .lab{display:inline-block;background:var(--b);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px}
+.card h3{font-size:22px;margin:10px 0 4px}
+.card h4{font-size:16px;margin:20px 0 6px}
+.card .when{font-size:14px;color:var(--mute);margin:0 0 12px;font-weight:600}
+.card p.t{font-size:15px;line-height:1.65;color:var(--sub);font-weight:600;margin:8px 0}
+.card ul{margin:10px 0 0;padding-left:18px;font-size:14.5px;line-height:1.65;color:var(--sub);font-weight:600}
+.card ul b{color:var(--ink)}
+.shape{background:var(--bl);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.6;font-weight:600}
+.shape b{display:block;color:var(--b);font-size:12px;margin-bottom:2px}
+details{margin-top:12px;background:#fffaf2;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+summary{font-size:15px;color:var(--ink);font-weight:700;cursor:pointer}
+details p{font-size:14.5px;line-height:1.65;color:var(--sub);font-weight:600;margin:10px 0 0}
+pre{white-space:pre-wrap;font:14px/1.6 "Pretendard Variable",sans-serif;background:#f6f7f9;border-radius:12px;padding:12px;color:var(--ink);margin:10px 0 0}
+.cp{margin-top:8px;width:100%;border:0;border-radius:14px;background:var(--ink);color:#fff;font:700 15px "Pretendard Variable",sans-serif;padding:12px}
+.cp.ok{background:var(--o)}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:30px;font-weight:600}
+.warn{background:#fff;border:1.5px dashed #f0b27a;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.7;font-weight:600;color:var(--sub)}
+.good{font-size:14px;color:#1f9d55;font-weight:700;margin-top:10px;line-height:1.6}
+figure{margin:14px 0 0}
+figure img{width:100%;border-radius:14px;border:1.5px solid var(--line);display:block}
+figcaption{font-size:12.5px;color:var(--mute);margin-top:6px;line-height:1.5;font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:13.5px;line-height:1.5}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{background:var(--ol);color:var(--ink);font-weight:700}
+td{color:var(--sub);font-weight:600}
+.tbox{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+.video{position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:2.5px solid var(--ink);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.src{font-size:12.5px;color:var(--mute);margin-top:6px;font-weight:600}
+
+.site{display:block;text-decoration:none;color:inherit;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin-top:12px;background:#fff}
+.site img{width:100%;display:block;border-bottom:1.5px solid var(--line);aspect-ratio:16/8;object-fit:cover;object-position:0 0}
+.site div{padding:12px 14px}.site b{font-size:17px}.site em{font-style:normal;float:right;color:var(--b);font-size:13px;font-weight:700;margin-top:3px}
+.site p{margin:4px 0 0;font-size:14px;line-height:1.6;color:var(--sub);font-weight:600}
+.hero{min-height:0!important;aspect-ratio:auto!important;height:auto!important;padding-bottom:24px!important}</style></head><body><div class="wrap"><div class="brand">@ppt.edi</div>
+<div class="hero"><span class="tag">CLAUDE TIP</span><h1>클로드로<br><em>취업 준비 자동화</em></h1><p>공고 찾기부터 자기소개서, 지원서 채우기까지 클로드와 함께 하는 순서예요.</p></div>
+<h2>처음 한 번 설치</h2><ol><li><b>Claude Code</b>를 설치하고 로그인해요. 유료 요금제가 필요해요.</li><li><b>Node.js 20 이상</b>을 설치해요.</li><li>터미널에 아래 한 줄을 넣어요. 플레이라이트(Microsoft의 무료 도구)가 연결돼요.</li></ol><pre>claude mcp add playwright npx @playwright/mcp@latest</pre>
+<h2>문장 1 · 공고 찾기</h2><pre>내 이력서 파일(이력서.md)을 읽어 줘.
+아래 채용 페이지를 훑어서 새 공고를 모으고, 나한테 맞는 순서로 표를 만들어 줘.
+맞는 이유와 부족한 점을 한 줄씩 적어 줘.
+
+[채용 페이지 주소 붙여 넣기]</pre><h2>문장 2 · 자기소개서</h2><pre>표에서 [회사 이름] 공고에 맞춰 자기소개서 초안을 써 줘.
+내 이력서에 있는 경험만 써. 없는 경험이나 숫자는 지어내지 마.</pre><h2>문장 3 · 말투 다듬기</h2><pre>이 자기소개서에서 AI가 쓴 티가 나는 딱딱한 표현을 찾아,
+내가 말하는 것처럼 자연스럽게 다듬어 줘. 내용은 바꾸지 마.</pre><h2>문장 4 · 지원서 채우기</h2><pre>이 지원서 화면에 이름, 학력, 지원 동기를 채워 줘.
+제출 버튼은 누르지 말고 멈춰. 내가 확인하고 직접 누를게.</pre>
+<h2>꼭 알아 둘 것</h2><div class="warn">채용 사이트마다 자동 접속을 막는 곳이 있어요. 이용약관을 먼저 확인하세요.<br>지원서는 제출 전에 꼭 직접 읽고 누르세요.<br>AI 탐지기를 반드시 통과한다고 장담할 수는 없어요. 내 말로 한 번 더 고치세요.<br>합격을 보장하는 방법은 아니에요.<br>영상 속 화면과 회사 이름은 예시예요.</div></div><script>
+document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='문장 복사';b.onclick=()=>{navigator.clipboard.writeText(p.textContent.trim()).then(()=>{b.textContent='복사했어요';b.classList.add('ok');setTimeout(()=>{b.textContent='문장 복사';b.classList.remove('ok')},1500)})};p.after(b)});
+</script></body></html>
